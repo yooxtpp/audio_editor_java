@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Server + Client" type="CompoundRunConfigurationType">
+    <toRun type="Application" name="ServerMain" />
+    <toRun type="Application" name="ClientApp" />
+    <method v="2" />
+  </configuration>
+</component>
